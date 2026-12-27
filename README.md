@@ -1,25 +1,44 @@
-# Hi, I'm Syed Ali 👋
+# Hi, I'm Syed Ali
 
-Customer support and verification specialist in Hyderabad. At Amazon I handled
-40-55 calls a day plus chats and emails with a 95%+ CSAT, verified IDs against
-accounts, processed refunds, wrote case notes, and escalated unresolved issues.
-I also trained new hires as a subject matter expert.
+**Customer Support & Operations Professional | Ex-Amazon | Founder & Academic Director, Next Gen Tutorials**
 
-## What I'm good at
-- **Verification & compliance:** document and ID review, account checks, SOP adherence
-- **Support operations:** complaint resolution, refunds, escalations, case documentation
-- **Tools:** Excel (lookups, pivots), SQL, ticketing and case tools
+I bring customer service, verification, documentation and operational leadership together to solve problems accurately and calmly. Based in Hyderabad, India.
 
-## Beyond support
-- **Founder, Next Gen Tutorials (2023 to present):** I run a private tutorial center
-  for Class 1 to 10. I appoint tutors for separate batches, plan tests, review
-  student work and track results and admissions.
+## Customer support experience — Amazon (Oct 2021 – Dec 2022)
 
-## Featured work
-- [Support SOP & Escalation Playbook](https://github.com/syedali-ops/support-sop-escalation-playbook): sample SOPs, escalation matrix and case-note templates
-- [Tutorial Center Operations](https://github.com/syedali-ops/tutorial-center-operations): tutor assignment, test planning, notes checking and corrections
+- Handled approximately **40–55 calls per day**, alongside email and chat, including simultaneous international chat conversations.
+- Maintained **95%+ customer satisfaction (CSAT)** while resolving order, delivery, billing and account-related enquiries.
+- Worked with approved knowledge resources and SOPs to make consistent, policy-aligned decisions.
+- Investigated order tracking, delivery delays, address corrections, cancellations, returns, refunds, exchanges and eligible concessions.
+- Reviewed account information and identity documentation when required, protecting customer privacy and following approved account-recovery procedures.
+- Prepared clear case notes, escalated unresolved or exceptional cases with supporting context and followed up on pending issues.
+- Supported new hires as a subject matter expert (SME), explaining workflows, common issues and quality expectations.
+- Cross-trained in back-office operations and worked with customers across international time zones.
 
-## Looking for
-Customer support, verification/KYC, and support operations roles.
+### How I handle a support case
 
-📧 sdali5999@gmail.com
+1. **Listen and clarify:** Understand the customer's concern, urgency and desired outcome.
+2. **Verify:** Complete the applicable authorization and account checks before disclosure or account changes.
+3. **Investigate:** Review the relevant order, contact history, system evidence and current SOP.
+4. **Decide:** Resolve independently when the criteria are clear; escalate exceptions or conflicts through the approved route.
+5. **Communicate:** Explain the decision in simple English, including next steps and realistic expectations.
+6. **Close the loop:** Record accurate case notes, follow through on commitments and share recurring issues for process improvement.
+
+## Operations & leadership
+
+As Founder and Academic Director of Next Gen Tutorials (Jan 2023 – present), I oversee teacher coordination, student admissions, academic planning, parent communication, fee tracking and operational quality. I apply the same principles of clear documentation, ownership and process consistency to education operations.
+
+## Featured projects
+
+| Project | What it demonstrates |
+|---|---|
+| [NextGen Campus](https://github.com/syedali-ops/tutorial-center-operations) | Open-source school operations prototype: student records, admissions, attendance, fee balances, printable receipts and reports. Includes automated smoke tests and an MIT license. |
+| [Support SOP & Escalation Playbook](https://github.com/syedali-ops/support-sop-escalation-playbook) | Original fictional support scenarios, decision checklists, escalation guidance, quality review and case-note templates. |
+
+## Skills
+
+Customer experience · Omnichannel support · Order management support · Account verification · Documentation · SOP adherence · Issue investigation · Escalation management · Conflict resolution · Quality assurance · Stakeholder communication · Process improvement · New-hire coaching · Excel · SQL fundamentals
+
+[LinkedIn](https://www.linkedin.com/in/syed-ali-068a04205/) · [Portfolio](https://alisye.netlify.app/)
+
+*Public project material uses fictional examples only. No confidential employer policies, customer records or private student data are included.*
